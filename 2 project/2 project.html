@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            font-family: 'Raleway', sans-serif;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .container {
+            height: 900px;
+            background-image: url('pexels-steppewalker-36599969.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 2% 6%;
+            align-items: center;
+        }
+
+        header h1 {
+            color: aqua;
+        }
+
+        header ul li {
+            list-style: none;
+            display: inline-block;
+            padding: 8px 12px;
+            position: relative;
+        }
+
+        header ul li a {
+            color: aqua;
+            font-size: 20px;
+        }
+
+        ul li:hover {
+            background-color: blueviolet;
+        }
+
+        .text-box {
+            width: 90%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+        .text-box h1 {
+            font-size: 62px;
+        }
+
+        .text-box p {
+            margin: 10px 0 40px;
+            font-size: 15px;
+        }
+
+        .btn1 {
+            display: inline-block;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 10px 34px;
+            font-size: 15px;
+            background: transparent;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .btn2 {
+            display: inline-block;
+            text-decoration: none;
+            border: 1px solid black;
+            padding: 10px 34px;
+            font-size: 15px;
+            background: transparent;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .btn1:hover {
+            border: 1px solid blueviolet;
+            background-color: blueviolet;
+            transition: 0.2s;
+        }
+
+        .btn2:hover {
+            border: 1px solid blueviolet;
+            background-color: blueviolet;
+            transition: 1s;
+        }
+
+        /* Course */
+        .course {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 600;
+        }
+
+        .row {
+            margin-top: 5%;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .course-col {
+            flex-basis: 31%;
+            background: lightpink;
+            border-radius: 10px;
+            margin-bottom: 5%;
+            padding: 20px 12px;
+            box-sizing: border-box;
+        }
+
+        h3 {
+            text-align: center;
+            font-weight: 600;
+            margin: 10px 0;
+        }
+
+        .course-col:hover {
+            box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        /* Campus */
+        .campus {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        .campus-col {
+            flex-basis: 32%;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .campus-col img {
+            width: 100%;
+            display: block;
+        }
+
+        .layer {
+            background: transparent;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: 0.5s;
+        }
+
+        .layer:hover {
+            background: rgba(150, 0, 0, 0.548);
+        }
+
+        .layer h3 {
+            width: 100%;
+            font-weight: 500;
+            color: white;
+            font-size: 26px;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            position: absolute;
+            opacity: 0;
+            transition: 0.5s;
+        }
+
+        .layer:hover h3 {
+            bottom: 49%;
+            opacity: 1;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;1,600&family=Raleway:ital,wght@1,100&family=Roboto:ital@1&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>D.C University</h1>
+            <div class="nav">
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">COURSE</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+        </header>
+        <div class="text-box">
+            <h1>World's Biggest University</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tenetur earum distinctio quisquam aliquid <br>
+                rerum quaerat officia consectetur, atque quos molestias. Amet beatae molestiae obcaecati ipsam.</p>
+            <button class="btn1">Visit Us</button>
+            <button class="btn2">About Us</button>
+        </div>
+    </div>
+    <!-- COURSES -->
+    <div class="course">
+        <h1>Courses We Offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi rerum voluptatem voluptas unde ut itaque.
+        </p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat cumque fugit molestiae accusamus
+                    veniam labore maxime iste voluptas voluptate soluta deleniti, ea deserunt facere, doloribus dolor
+                    eum quisquam distinctio animi.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat cumque fugit molestiae accusamus
+                    veniam labore maxime iste voluptas voluptate soluta deleniti, ea deserunt facere, doloribus dolor
+                    eum quisquam distinctio animi.</p>
+            </div>
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat cumque fugit molestiae accusamus
+                    veniam labore maxime iste voluptas voluptate soluta deleniti, ea deserunt facere, doloribus dolor
+                    eum quisquam distinctio animi.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Campus -->
+    <div class="campus">
+        <h1>Our Global Campus</h1>
+        <p1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit sapiente sint quod dolorem expedita
+            consequatur.</p1>
+        <div class="row">
+            <div class="campus-col">
+                <img src="https://wallpaper.dog/large/20469621.jpg">
+                <div class="layer">
+                    <h3>LONDON</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="https://i.pinimg.com/originals/6b/0a/8f/6b0a8f43da5cb97666f766c1ec64b70b.jpg">
+                <div class="layer">
+                    <h3>NEW YORK</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="https://wallpaperaccess.com/full/459127.jpg">
+                <div class="layer">
+                    <h3>WASHINGTON</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
